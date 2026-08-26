@@ -1,0 +1,26 @@
+{
+  "name": "iot-railstation-server",
+  "version": "1.0.0",
+  "description": "This is the Open Source IoT-Railstation Server Software to run and manage your Train Tracks and Devices.",
+  "homepage": "https://github.com/IoT-Railstation/IoT-Railstation-Server#readme",
+  "bugs": {
+    "url": "https://github.com/IoT-Railstation/IoT-Railstation-Server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IoT-Railstation/IoT-Railstation-Server.git"
+  },
+  "license": "ISC",
+  "author": "Heinke Hamjediers",
+  "type": "commonjs",
+  "main": "backend.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node backend.js",
+    "user": "echo \"Adds an new User for the Desktop App\" && exit 1",
+    "update": "echo \"Updates the Server Application\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
