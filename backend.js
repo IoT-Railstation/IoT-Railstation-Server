@@ -5,6 +5,10 @@
 
 */
 
+const logger = require('./logger.js')
 
+logger.info("Webserver startet")
+logger.debug("Konfig geladen")
+logger.error("MQTT Verbindung fehlgeschlagen")
 
 console.log("Backend ✅")
